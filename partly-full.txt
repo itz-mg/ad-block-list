@@ -1,0 +1,43 @@
+# Google Ads / DoubleClick
+pagead2.googlesyndication.com
+pagead2.googleadservices.com
+adservice.google.com
+googleads.g.doubleclick.net
+stats.g.doubleclick.net
+static.doubleclick.net
+m.doubleclick.net
+mediavisor.doubleclick.net
+
+# Google Analytics (FULL BLOCK)
+www.google-analytics.com
+ssl.google-analytics.com
+analytics.google.com
+click.googleanalytics.com
+
+# Amazon AWS ad/tracking hosts
+adtago.s3.amazonaws.com
+analyticsengine.s3.amazonaws.com
+
+# AdColony (mobile ads)
+adc3-launch.adcolony.com
+
+# Hotjar (tracking)
+script.hotjar.com
+static.hotjar.com
+vars.hotjar.com
+
+# Generic trackers (IMPORTANT)
+connect.facebook.net
+www.facebook.com/tr
+bat.bing.com
+c.amazon-adsystem.com
+
+# Common ad delivery
+ads.yahoo.com
+ad.doubleclick.net
+securepubads.g.doubleclick.net
+
+# Error / session trackers
+browser.sentry-cdn.com
+sentry.io
+ingest.sentry.io
